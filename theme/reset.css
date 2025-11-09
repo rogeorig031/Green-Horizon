@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--wsite-p-font);
+}
+:root {
+    --wsite-p-font: "Poppins", sans-serif;
+    --wsite-s-font: "Poppins", sans-serif;
+    --wsite-a-font: "Poppins", sans-serif;
+    --wsite-h1: clamp(32px, calc(32px + 2vw), 72px);
+    --wsite-h2: clamp(28px, calc(28px + 1.5vw), 56px);
+    --wsite-h3: clamp(24px, calc(24px + 1.2vw), 44px);
+    --wsite-p: font-size: clamp(14px, calc(14px + 0.5vw), 18px);
+    --wsite-small: 5px;
+    --wsite-btn: 14.4px;
+    --wsite-primary: #0d0d0d;
+    --wsite-secondary: #4d4d4d;
+    --wsite-accent: #ff0000;
+    --wsite-muted: #afafaf;
+    --wsite-bg: #ffffff;
+    --wsite-d-bg: #f8f8f8;
+    --wsite-l-bg: #f4f4f4;
+    --normal: 400;
+}
+
+img {
+    display: block;
+}

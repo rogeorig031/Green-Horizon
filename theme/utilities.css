@@ -1,0 +1,77 @@
+/* Layout Start */
+    .row {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .col {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .wrap {
+    flex-wrap: wrap;
+    }
+
+    .wrap-rev {
+    flex-wrap: wrap-reverse;
+    }
+
+    .cen {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .justify-cen {
+        justify-content: center;
+    }
+
+    .align-cen {
+        align-items: center;
+    }
+/* Layout End */
+
+
+/* 8 Point Spacing Start*/
+
+    .s-m {
+        margin: 16px;
+    }
+
+    .m-m {
+        margin: 24px;
+    }
+
+    .l-m {
+        margin: 32px;
+    }
+
+    .xl-m {
+        margin: 64px;
+    }
+
+    .s-p {
+        padding: 16px;
+    }
+
+    .m-p {
+        padding: 24px;
+    }
+
+    .l-p {
+        padding: 32px;
+    }
+
+    .xl-p {
+        padding: 64px;
+    }
+
+    .sg {
+        gap: 16px;
+    }
+
+/* 8 Point Spacing End*/
+
+    .normal {
+        font-weight: 400;
+    }

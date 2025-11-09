@@ -1,0 +1,144 @@
+.btn {
+    padding: 8px 24px;
+    background: #F2EC51;
+    border: solid 1px #F2EC51;
+    border-radius: 50px;
+    color: #0d0d0d;
+    transition: all 0.6s ease;
+    text-decoration: none;
+    margin: 16px 8px;
+}
+
+.btn:hover{
+    background: #cecb6b;
+    border: solid 1px #cecb6b;
+    color: #303030;
+}
+
+.heading-con {
+    margin-bottom: 64px;
+}
+
+    .card {
+        /* border: solid 2px #000; */
+        border-radius: 25px;
+        padding: 16px;
+        background: #f7f7f7;
+        position: relative;
+        min-height: 250px;
+        
+    }
+
+    .card img {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 25px;
+        z-index: 90;
+        
+    }
+
+    .card h6 {
+        position: relative;
+        line-height: 1.25;
+        bottom: -124px;
+        left: 0;
+        z-index: 100;
+        color: #fff;
+    }
+
+    .card p {
+        position: relative;
+        line-height: 1.25;
+        bottom: -124px;
+        left: 0;
+        z-index: 100;
+        color: #fff;
+        padding-bottom: 8px;
+    }
+
+    .card .btn {
+        position: relative;
+        bottom: -124px;
+        left: 0;
+        z-index: 100;
+        border-radius: 50px;
+        padding: 25px;
+        max-width: 50px;
+        width: 100%;    
+        max-height: 50px;
+        margin: 0px 0px 0px 12px;
+    }
+
+    .card .btn i{
+        color: rgb(0, 0, 0);
+        font-size: 24px;
+        margin: 0 auto;
+        position: relative;
+        top: -11px;
+        left: -11px;
+    }
+
+    .overlay {
+        background: rgba(0, 0, 0, 0.35);
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border-radius: 25px;
+        z-index: 95;
+    }
+
+    .overlay-fh {
+        background: rgba(0, 0, 0, 0.35);
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        /* border-radius: 25px; */
+        z-index: 95;
+    }
+
+    .s-m {
+        margin: 16px;
+    }
+
+    .m-m {
+        margin: 24px;
+    }
+
+    .l-m {
+        margin: 32px;
+    }
+
+    .xl-m {
+        margin: 64px;
+    }
+
+    .s-p {
+        padding: 16px;
+    }
+
+    .m-p {
+        padding: 24px;
+    }
+
+    .l-p {
+        padding: 32px;
+    }
+
+    .xl-p {
+        padding: 64px;
+    }
+
+    .normal {
+        font-weight: 400;
+    }
+    .sg {
+        gap: 16px;
+    }
